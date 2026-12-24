@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Wheat Seeds",
+    "category": "Seeds",
+    "seller": "Seller A",
+    "price": 500,
+    "stock": 10,
+    "unit": "5 kg bag",
+    "icon": "🌾",
+    "description": "High-yield certified wheat seeds suited for Rabi cultivation."
+  },
+  {
+    "id": 2,
+    "name": "Urea Fertilizer",
+    "category": "Fertilizers",
+    "seller": "Seller B",
+    "price": 300,
+    "stock": 5,
+    "unit": "25 kg bag",
+    "icon": "🧪",
+    "description": "Nitrogen-rich granular urea fertilizer for vigorous crop growth."
+  },
+  {
+    "id": 3,
+    "name": "Mustard Seeds",
+    "category": "Seeds",
+    "seller": "Seller A",
+    "price": 700,
+    "stock": 0,
+    "unit": "2 kg pack",
+    "icon": "🌼",
+    "description": "High oil-content hybrid mustard seeds for seasonal sowing."
+  },
+  {
+    "id": 4,
+    "name": "Neem Oil Bio-Spray",
+    "category": "Crop Protection",
+    "seller": "Seller C",
+    "price": 450,
+    "stock": 8,
+    "unit": "1 L bottle",
+    "icon": "🛡️",
+    "description": "Botanical broad-spectrum pest repellent safe for organic farming."
+  },
+  {
+    "id": 5,
+    "name": "DAP Fertilizer",
+    "category": "Fertilizers",
+    "seller": "Seller B",
+    "price": 600,
+    "stock": 12,
+    "unit": "25 kg bag",
+    "icon": "🌱",
+    "description": "Di-ammonium phosphate for strong root development and flowering."
+  }
+]
